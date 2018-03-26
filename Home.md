@@ -4,8 +4,8 @@
  * **[Planificación de la materia](https://drive.google.com/open?id=1lFMkVaT61FHwAvB8mIx29Y942EzjngwV)**
 
 # Curso 2018
-
  * Clases y temas: [[Clases2018]]
+ * Slides: [en el repo](https://github.com/ucseml-team/machine-learning-course/tree/master/slides)
  * Entregas: Entregas
  * Grupos: Grupos
  * Correcciones: Correcciones2018
