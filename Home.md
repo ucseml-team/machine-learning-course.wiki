@@ -5,7 +5,8 @@
 
 # Curso 2018
  * Clases y temas: [[Clases2018]]
- * Slides: [en el repo](https://github.com/ucseml-team/machine-learning-course/tree/master/slides)
  * Entregas: Entregas
  * Grupos: Grupos
  * Correcciones: Correcciones2018
+ * Slides:
+    * [Intro](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro.ipynb)
