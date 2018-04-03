@@ -10,3 +10,5 @@
  * Correcciones: Correcciones2018
  * Slides:
     * [Intro](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro.ipynb)
+    * [Metrics](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/metrics.ipynb)
+    * [Preprocessing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/preprocessing.ipynb)
