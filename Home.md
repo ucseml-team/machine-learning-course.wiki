@@ -16,3 +16,4 @@
     * [Linear Regression - Gradient Descent](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/linear_regression.ipynb)
     * [Logistic Regression](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/logistic_regression.ipynb)
     * [K Nearest Neighbors](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/k_nn.ipynb)
+    * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
