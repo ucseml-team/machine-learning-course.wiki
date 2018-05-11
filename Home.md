@@ -17,5 +17,7 @@
     * [Logistic Regression](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/logistic_regression.ipynb)
     * [K Nearest Neighbors](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/k_nn.ipynb)
     * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
+    * [Decision Trees](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/decision_trees.ipynb)
+    * [Ensembles](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
 * Prácticas:
     * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
