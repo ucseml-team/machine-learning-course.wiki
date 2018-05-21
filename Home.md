@@ -21,3 +21,4 @@
     * [Ensembles](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
 * Prácticas:
     * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
+    * [TP 1: Análisis Exploratorio de Datos](TP1_2018)
