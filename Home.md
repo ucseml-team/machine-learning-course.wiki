@@ -19,6 +19,10 @@
     * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
     * [Decision Trees](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/decision_trees.ipynb)
     * [Ensembles](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
+    * [Computer Vision](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
+    * [Natural Language Processing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
+    * [Unsupervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/unsupervised_learning.ipynb)
+    * [Anomaly Detection](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/anomaly_detection.ipynb)
 * Prácticas:
     * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
     * [TP 1: Análisis Exploratorio de Datos](TP1_2018)
