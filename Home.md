@@ -26,7 +26,7 @@
  * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
  * [Decision Trees](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/decision_trees.ipynb)
  * [Ensembles](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
- * [Analisis exploratorio de datos](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
+ * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
  * [Feature engineering](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/feature_engineering.ipynb)
  * [Computer Vision](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
  * [Natural Language Processing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
