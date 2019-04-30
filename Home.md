@@ -37,6 +37,6 @@
     * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
     * [Intro herramientas basicas](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro_herramientas_basicas.ipynb)
     * [TP 1: Análisis Exploratorio de Datos](TP1_2019)
-    <!-- * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2018) -->
+    * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2019)
     <!-- * [TP 3 opción A: Procesamiento de lenguaje natural](TP3_2018_nlp) -->
     <!-- * [TP 3 opción B: Computer Vision](TP3_2018_cv) -->
