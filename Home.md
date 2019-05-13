@@ -29,6 +29,7 @@
  * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
  * [Feature engineering](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/feature_engineering.ipynb)
  * [Computer Vision](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
+ * [Recommender Systems](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/recommender_systems.ipynb)
  * [Natural Language Processing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
  * [Unsupervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/unsupervised_learning.ipynb)
  * [Anomaly Detection](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/anomaly_detection.ipynb)
