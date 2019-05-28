@@ -33,6 +33,8 @@
  * [Natural Language Processing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
  * [Unsupervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/unsupervised_learning.ipynb)
  * [Anomaly Detection](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/anomaly_detection.ipynb)
+ * [Reinforcement learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/reinforcement_learning.ipynb)
+
 
 * Prácticas:
     * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
