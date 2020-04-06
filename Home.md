@@ -3,6 +3,12 @@
  * **[Grupo de discusión](https://groups.google.com/group/ucse-ml)** (para consultas, debates, etc.)
  * **[Planificación de la materia](https://drive.google.com/open?id=1lFMkVaT61FHwAvB8mIx29Y942EzjngwV)**
 
+# Curso 2020
+ * Clases y temas: [[Clases2020]]
+ * Entregas: Entregas
+ * Grupos: Grupos
+ * Correcciones: [[Correcciones2020]]
+
 # Curso 2019
  * Clases y temas: [[Clases2019]]
  * Entregas: Entregas
