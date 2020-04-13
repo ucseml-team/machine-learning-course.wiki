@@ -28,6 +28,7 @@
 | -                                       | -                      | -                      | -           |
 | Introducción general a Machine Learning | 2                      |                        |  1          | 
 | Evaluación de performance               | 2                      |                        |  1          |
+| Limpieza y pre - procesado.             | 2                      |                        |  1          |
 | **Enunciado TP 1**                      | 2                      |                        |             |
 | -                                       | -                      | -                      | -           |
 | Aprendizaje supervisado (SL)            | 3                      |                        |  2          |
@@ -40,7 +41,7 @@
 | Algoritmos de ensembles                 | 4                      |                        |  3          |
 | **Parcial 2**                           | 4                      |                        |             |
 | -                                       | -                      | -                      | -           |
-| Pre procesado e Ing de features         | 5                      |                        |  4          |
+| Ing de features                         | 5                      |                        |  4          |
 | **Presentación TP 1** (5' por grupo)    | 5                      |                        |             |
 | Intro sklearn                           | 5                      |                        |             |
 | **Enunciado TP 2**                      | 5                      |                        |             |
