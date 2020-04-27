@@ -6,20 +6,14 @@
 # Curso 2020
  * Clases y temas: [[Clases2020]]
  * Videos clases remotas: [Videos 2020](https://drive.google.com/drive/folders/1GDVuxMQe_wcqJvpU2zka8rnOajznEtV2?usp=sharing)
- * Entregas: Entregas
- * Grupos: Grupos
  * Correcciones: [[Correcciones2020]]
 
 # Curso 2019
  * Clases y temas: [[Clases2019]]
- * Entregas: Entregas
- * Grupos: Grupos
  * Correcciones: Correcciones2019
 
 # Curso 2018
  * Clases y temas: [[Clases2018]]
- * Entregas: Entregas
- * Grupos: Grupos
  * Correcciones: Correcciones2018
  
 # Slides:
@@ -43,7 +37,8 @@
  * [Reinforcement learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/reinforcement_learning.ipynb)
 
 
-* Prácticas:
+# Prácticas
+
     * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
     * [Intro herramientas basicas](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro_herramientas_basicas.ipynb)
     * [TP 1: Análisis Exploratorio de Datos](TP1_2020)
