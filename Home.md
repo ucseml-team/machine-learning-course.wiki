@@ -6,15 +6,12 @@
 # Curso 2020
  * Clases y temas: [[Clases2020]]
  * Videos clases remotas: [Videos 2020](https://drive.google.com/drive/folders/1GDVuxMQe_wcqJvpU2zka8rnOajznEtV2?usp=sharing)
- * Correcciones: [[Correcciones2020]]
 
 # Curso 2019
  * Clases y temas: [[Clases2019]]
- * Correcciones: Correcciones2019
 
 # Curso 2018
  * Clases y temas: [[Clases2018]]
- * Correcciones: Correcciones2018
  
 # Slides:
  * [Intro](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro.ipynb)
