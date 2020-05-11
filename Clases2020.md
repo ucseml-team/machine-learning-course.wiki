@@ -44,12 +44,12 @@
 | Ing de features                         | 5                      |                        |  4          |
 | **Presentación TP 1** (5' por grupo)    | 5                      |                        |             |
 | Intro sklearn                           | 5                      |                        |             |
-| **Enunciado TP 2**                      | 5                      |                        |             |
 | **Parcial 3**                           | 5                      |                        |             |
 | -                                       | -                      | -                      | -           |
 | Aprendizaje no supervisado (UL)         | 6                      |                        |  5          |
 | Clustering                              | 6                      |                        |  5          |
 | Detección de anomalías                  | 6                      |                        |  5          |
+| **Enunciado TP 2**                      | 6                      |                        |             |
 | **Parcial 4**                           | 6                      |                        |             |
 | -                                       | -                      | -                      | -           |
 | Procesamiento de Lenguaje Natural (NLP) | 7                      |                        |  6          |
