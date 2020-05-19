@@ -7,6 +7,7 @@
  * Clases y temas: [[Clases2020]]
  * Videos clases remotas: [Videos 2020](https://drive.google.com/drive/folders/1GDVuxMQe_wcqJvpU2zka8rnOajznEtV2?usp=sharing)
  * Grupos: [[Grupos2020]]
+ * Correcciones: [[Correcciones2020]]
 
 # Curso 2019
  * Clases y temas: [[Clases2019]]
