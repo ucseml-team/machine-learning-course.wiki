@@ -18,7 +18,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 * La forma en la que convierten el target a binario es un poco lenta, se podría hacer directamente comparando por igualdad, sin usar regexes. No es grave, pero puede interesarles saberlo.
 
-<!---**Nota**: Aprobado-->
+**Nota**: Aprobado
 
 ## Grupo 2
 
@@ -28,7 +28,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 * Falta indicar que procesamiento se aplicaría a determinadas variables de entrada como "occupation_type".
 
-<!---**Nota**: Distinguido-->
+**Nota**: Distinguido
 
 ## Grupo 3
 
@@ -39,7 +39,7 @@ Conclusiones, como “como puede verse, la variable X tiene un gran impacto en l
 
 * Faltaría explicar si tienen o no que hacerle algún preprocesamiento a las variables de entrada.
 
-<!---**Nota**: Aprobado-->
+**Nota**: Aprobado
 
 ## Grupo 4
 
@@ -61,7 +61,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 * No aclararon que transformaciones se necesitarían aplicar a las variables de entrada.
 
-<!---**Nota**: Aprobado-->
+**Nota**: Aprobado
 
 ## Grupo 5
 
@@ -69,7 +69,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 * Es muy bueno el trabajo de investigación que realizaron para poder generar variables a partir de las cuales construir un dataset útil para el problema.
 
-<!---**Nota**: Distinguido-->
+**Nota**: Distinguido
 
 ## Grupo 6
 
@@ -85,4 +85,4 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 * No aclaran problemas o inconvenientes de tener el target desbalanceado.
 
-<!---**Nota**: Aprobado-->
+**Nota**: Aprobado
