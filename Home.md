@@ -43,5 +43,4 @@
  * [Intro sklearn](https://github.com/ucseml-team/machine-learning-course/blob/master/titanic/intro_sklearn.ipynb)
  * [TP 1: Análisis Exploratorio de Datos](TP1_2020)
  * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2020)
- * [TP 3 opción A: Procesamiento de lenguaje natural](TP3_2020_NLP)
- * [TP 3 opción B: Computer Vision](TP3_2020_CV)
+ * [TP 3: Computer Vision](TP3_2020)
