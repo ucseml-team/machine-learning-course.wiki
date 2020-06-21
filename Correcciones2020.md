@@ -10,6 +10,8 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 ## Grupo 1
 
+# TP1
+
 * En el notebook sería importante que arranquen describiendo el problema y lo que van a intentar predecir, que no haya que deducirlo leyendo el resto. Algo super breve, un párrafo o menos, diciendo “tenemos tales datos, y lo que vamos a intentar predecir es tal cosa”.
 
 * También sería útil que aclaren qué pasos hay que correr para tener el dataset listo, o agregar una celda que los haga (es solo una pavada, descomprimir, pero la idea es que funcione todo sin tener que andar adivinando).
@@ -20,7 +22,35 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 **Nota**: Aprobado
 
+# TP2
+
+* La elección de precision como métrica, por sí sola, puede generar un poco de ruido. Ejemplo: si tengo precisión del 99% pero recall de 0,01%, tal vez en términos generales preferiría otro modelo que tenga precisión de 95% con recall del 25%. Si bien puede ser que más allá de esto, igualmente se seleccione esa métrica, estaría bueno mencionarlo.
+
+* El primer modelo dice como título "Regresión lineal", pero es una regresión logística. Seguro fue un typo :)
+
+* En las conclusiones de varios de los modelos dicen "la probabilidad de que el modelo acierte sobre los prestamos que se van a pagar es...", al presentar el valor de Precision. Ojo que así como está dicho, no es cierto. Probablemente sea un error de redacción, pero vale la pena aclararlo: no es la probabilidad de acierto sobre los préstamos que se van a pagar. Es la probabilidad de acierto en los préstamos *que el modelo predice* que se van a pagar, que no es lo mismo (a pagar reales vs predichos a pagar). Algo similar pasa en la última oración del notebook, aunque solo en la primera mitad, la segunda mitad lo aclara correctamente.
+
+* En las conclusiones habría sido interesante algún análisis un poco más detallado de las features que tuvieron más impacto en las predicciones, ya que hay algunas tendencias bastante fuertes. Por ejemplo, en el primer modelo es super interesante el hallzago de la influencia positiva de la variable de "préstamo para boda", en el caso de la regresión logística. Estaría bueno analizar si es que se trata de muchos casos y una tendencia real, o pocos casos puntuales que desviaron mucho el impacto de esa variable. Y es interesante cómo impacta el interest rate en la mayoría de los modelos!
+
+* La visualización que muestra los coeficientes está muy buena, pero las escalas de colores confunden un poco. Tal vez se podría haber usado una escala que vaya de rojo a verde, donde un rojo intenso es un valor muy negativo y un verde intenso, un valor muy positivo.
+
+* Cuando mencionan que para árboles "se tuvieron que especificar algunos hiperparametros para evitar el sobreentrenamiento", estaría bueno que expliquen cuáles fueron y con qué valores probaron. Lo mismo sucede en random forest y boosting.
+
+* Interesante que usaron `%%time`! Aunque un detalle, lo están usando en un montón de celdas donde no les dice nada, porque la celda solo define una función. En esos casos están solo midiendo cuánto demora en definirse la función, y no cuánto demora la función en ejecutarse.
+
+* "Entendemos que los primeros tres modelos no sobreentrenan, ya que los valores de train y test no presentan grandes variaciones,". Por qué suponen que boosting sí lo hace?
+
+**Nota**: Aprobado
+
+# TP3
+
+* (Pendiente de corrección)
+
+**Nota**: (Pendiente de corrección)
+
 ## Grupo 2
+
+# TP1
 
 * El requirements.txt tiene requerimientos innecesarios que solo funcionan en Windows y versiones super específicas de python. Esto es consecuencia de lo que mencionamos en el feedback general, de que probablemente lo generaron haciendo un pip freeze, cosa que no es correcta. Limpienlo para dejar solo las cosas de las que ustedes dependen, y que de esa forma funcione también en otros sistemas operativos.
 
@@ -30,7 +60,35 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 **Nota**: Distinguido
 
+# TP2
+
+* El requirements.txt tiene una linea que dice `python==3.7.0`, que impide que se instale usando pip. Recuerden que el requirements.txt lista las libs de terceros a instalar, python no es una lib de python :) Siempre prueben ustedes mismos el requirements.txt antes de entregar, simplemente instalando con pip (`pip install -r requirements.txt`, recomendado con `--user` al final si están en linux).
+
+* En el requirements.txt falta la dependencia `sklearn-pandas` que usan en los notebooks.
+
+* Interesante el uso que hicieron de WOEEncoding :) Pero pregunta: probaron con otros métodos de encodeo de esa información? Ya que fue tan difícil lograr un modelo que genere buenas predicciones, una de las primeras cosas que valdría la pena probar es cambiar el preprocesado de la data.
+
+* Para un par de features numéricas usaron formatos de encodeo en los que se pierde la información de escala, y eso puede haber sido una razón importante por la cual los modelos no lograron buenos resultados. Al utilizar el WOEEncoding para cosas como el rango de ingresos, al modelo le termina llegando una especie de one-hot encoder con probabilidades, pero pierde la información de que un ingreso de 5000usd es mucho mayor a un ingreso de 1000usd, y que quizás a mayor ingreso, más chances de pagar. Estos encoders que convierten a N columnas independientes (sea one-hot, woe, etc) convienen cuando la información es categórica y no tiene una relación de escala entre las categorías posibles. Cuando se trata de números y tienen una escala, es mucho mejor usar algo como binning, para preservar esa información que puede ser muy importante.
+
+* La elección del hiperparámetro min_leaf para árboles y ensembles es un poco exigente dado el número de casos que tienen. Probaron con menos evitando recortar el sobreentrenamiento con otros hiperparámetros diferentes?.
+
+* Bien usado Grid Search :) Y también en general muy ordenado el tema de comparar experimentos con diferentes configuraciones.
+
+* Me llamó la atención que en general, en los resultados validation fue siempre peor que test. Suena un poco raro, ya que en test y validation la performance debería ser similar. Mirando el notebook no logro encontrar la causa de esto, pero si tengo tiempo extra voy a volver a mirarlo con más detalle.
+
+* Faltaría aclarar qué métrica reportarían al cliente finalmente, y qué ventajas tienen algunos modelos como árboles o regresión logística frente a otros con resultados similares.
+
+**Nota**: Distinguido
+
+# TP3
+
+* (Pendiente de corrección)
+
+**Nota**: (Pendiente de corrección)
+
 ## Grupo 3
+
+# TP1
 
 * En el notebook sería importante que arranquen describiendo el problema y lo que van a intentar predecir, que no haya que deducirlo leyendo el resto. Algo super breve, un párrafo o menos, diciendo “tenemos tales datos, y lo que vamos a intentar predecir es tal cosa”.
 
@@ -41,7 +99,39 @@ Conclusiones, como “como puede verse, la variable X tiene un gran impacto en l
 
 **Nota**: Aprobado
 
+# TP2
+
+* En el requirements.txt falta la dependencia `sklearn-pandas` que usan en los notebooks.
+
+* En las explicaciones de Feature Engineering, `description_length` está en el grupo equivocado :) Y habría sido interesante probar si no hacía falta hacer binning de esta feature también.
+
+* La elección de precision como métrica, por sí sola, puede generar un poco de ruido. Ejemplo: si tengo precisión del 99% pero recall de 0,01%, tal vez en términos generales preferiría otro modelo que tenga precisión de 95% con recall del 25%. Si bien puede ser que más allá de esto, igualmente se seleccione esa métrica, estaría bueno mencionarlo.
+
+* En las conclusiones habría sido interesante algún análisis un poco más detallado de las features que tuvieron más impacto en las predicciones, ya que hay algunas tendencias bastante fuertes.
+
+* La visualización que muestra los coeficientes está muy buena, pero las escalas de colores confunden un poco. Tal vez se podría haber usado una escala que vaya de rojo a verde, donde un rojo intenso es un valor muy negativo y un verde intenso, un valor muy positivo.
+
+* Respecto a las técnicas para evitar sobreentrenamiento, explican que utilizaron la matriz de confusión para ello. Pero esa matriz no les previene el sobreentrenamiento, solamente les permite visualizarlo si es que comparan resultados entre test y train. Quizás quisieron decir eso? Una técnica que sí utilizaron, fue justamente tener un set de test con el que evaluar comparando contra train. También podrían haber utilizado algo más sofisticado como validación cruzada, etc.
+
+* En las conclusiones finales hay otro detalle que puede ser error de redacción, pero que como está dicho no es cierto: "va a acertar en un 95% de las decisiones que tome". El modelo va a acertar en el 95% de las veces que diga "es fake" (precision), no en el 95% de todas sus deciciones (accuracy).
+
+* Estaría bien mencionar también, en la selección del modelo, que ventajas tiene regresión logística versus otros algoritmos.
+
+* Bien usado Grid Search :)
+
+* Fue re interesante ver los buenos resultados que se lograron en este problema, no lo esperábamos :) Igualmente como charlamos en clases, quizás se debe a un bias en el set de datos, que puede ser que se componga solo de casos muy claros (extremos), excluyendo casos difíciles.
+
+**Nota**: Aprobado
+
+# TP3
+
+* (Pendiente de corrección)
+
+**Nota**: (Pendiente de corrección)
+
 ## Grupo 4
+
+# TP1
 
 * En el notebook sería importante que arranquen describiendo el problema y lo que van a intentar predecir, que no haya que deducirlo leyendo el resto. Algo super breve, un párrafo o menos, diciendo “tenemos tales datos, y lo que vamos a intentar predecir es tal cosa”.
 
@@ -63,7 +153,43 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Aprobado
 
+# TP2
+
+* Probaron el `requirements.txt` antes de subirlo? Suena a que generaron el contenido del requirements con algo que liste todas las cosas que tienen instaladas, como pip freeze. Eso no es buena idea, genera un montón de problemas al intentar instalar las deps en un entorno nuevo (como los nuestros de los profes). El requirements solo debería contener la lista de libs que ustedes importan y usan, no toooooodo el detalle de las sub-dependencias que ellas tienen, porque eso depende de cada sistema operativo y entorno. Ej: si ustedes usan libsupercool, el requirements debería decir "libsupercool==2.0.0" y nada más. Porque quizás libsupercool tiene subdependencias diferentes en linux y windows, y si ustedes ponen todas las sub-dependencias que ustedes terminaron teniendo, entonces fuerzan a que ese requirements solo funcione en un entorno igual al que ustedes usaron. Esto es algo que ya les comentamos en la entrega anterior (feedback general), porque llevó un buen rato de ir sacando cosas de a una del requirements y probando, hasta que pude instalar las deps :)
+
+* En el requirements.txt falta la dependencia `sklearn-pandas` que usan en los notebooks.
+
+* A la hora de definir las métricas utilizadas, hacen un par de afirmaciones que no son ciertas sobre precision y recall. Quizás es error de redacción, pero como están dichas las cosas, no son verdad. En particular: "Precission que nos interesará ser precisos en los casos en los que queremos estar seguros de hacer una predicción correcta", y "a través de recall nos permitirá que la predicción sea la correcta en la mayoría de los casos". De la forma en la que ustedes tienen el target (1=fraudulento, 0=real), precision solo les dice qué porcentaje de predicciones de tipo "es fraudulento", acertaron. Y recall les dice del total real de fraudulentos, qué porcentaje detectaron. Ambas cosas no son lo que ustedes definieron en ese párrafo, que básicamente suena en ambas medidas a "queremos acertar en la mayoría de los casos" (lo que sería simplemente accuracy).
+
+* Sobre ese mismo párrafo: es una copia de un TP de otros alumnos del 2019.
+
+* Similar a lo que sucedió en el TP1, tienen eliminación de varias columnas que suena a que podrían tener importancia para la predicción, como el rango de sueldo ofrecido, la industria, o la función. Para eliminar datos de ese tipo hace falta demostrar que no son útiles (cosa que tiene su dificultad). Si no está demostrado, es mejor dejar los datos y que el modelo decida si los usa o no.
+
+* La conclusión de que la regresión logística no funciona porque no es un problema linealmente divisible no es del todo correcta. Tal vez lo que está pasando es que simplemente al estar desbalanceado, la función de optimización está llegando a un resultado que no es el que a ustedes les sirve. Podrían haber probado modificando el valor del parámetro "class_weight".
+
+* Por qué no probaron seguir acotando los parámetros en random forest para ver si podían contrarrestar el overfitting?
+
+* Genial la utilización de técnicas vistas en clase para procesar texto de entrada.
+
+* Pero un tema que queda abierto es el probar las features de texto más avanzadas con el primer grupo de modelos (todos salvo KNN), en los que solamente probaron con las features de cantidad de palabras. Dado que las features de texto más avanzadas tienen muchísima más información, esos otros modelos quizás podrían haber hecho uso de esa info y aprender a realizar mejores predicciones. Incluso por la cantidad de features con las que terminan, KNN no es tan buena idea (KNN se lleva mal con features muy dispersas), mientras que árboles o regresión logística pueden andar mucho mejor.
+
+* Utilizar una matriz de confusión no garantiza que se evite el sobreentrenamiento. En su caso el método que pareciera que utilizar para evitarlo es separar el conjunto de datos en train y test, para verificar el rendimiento del modelo en un conjunto de datos no visto previamente. También podrían haber utilizado algo más sofisticado como validación cruzada, etc.
+
+* En las conclusiones mencionan que el 0.6 de F-1 lo informarían como un 60% de confianza en la predicción, cosa que no es real. Algo charlamos en clases, pero F-1 es realmente difícil de explicar en términos "humanos", quizás sería bueno elegir algún otro tipo de métrica o forma de expresarlo para el cliente.
+
+* La métrica reportada al cliente debería ser la calculada con el dataset de validation. La idea es reportar una métrica que no hayan estado contemplando en fase de experimentación y contraste de modelos.
+
+**Nota**: Aprobado
+
+# TP3
+
+* (Pendiente de corrección)
+
+**Nota**: (Pendiente de corrección)
+
 ## Grupo 5
+
+# TP1
 
 * Sería importante que agreguen un README en el repo, explicando cómo instalar las dependencias extras que no son de pip, o explicarlo al inicio del notebook. Porque tuvimos que investigar por nuestra cuenta cómo hacerlo (era fácil, pero la idea es que funcione todo sin tener que andar adivinando).
 
@@ -71,7 +197,31 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Distinguido
 
+# TP2
+
+* La coincidencia de `evaluate_model` es super común! se dio en casi todos los grupos :)
+
+* Muy interesante las cosas que sumaron al TP más allá de la consigna, como el simulador, tener un baseline, etc.
+
+* Al definir la clase TradeSimulator, no hace falta que pongan todos esos atributos fuera del `__init__`. De hecho, eso no hace lo que ustedes esperan: esos son atributos de clase, no de instancia, que comparten el valor entre todas las instancias de la clase (pero después los pisan en el init).
+
+* La definición de las métricas está bien, y es muy bueno que hayan desarrollado una métrica puntual para su problema.
+
+* Lo charlamos en la presentación, pero la separación de los conjuntos para realizar las simulaciones no tenía del todo sentido, o al menos no como lo están justificando. Se podría utilizar igualmente el conjunto de datos de test para eso, y seguir manipulando train como les resulte más conveniente.
+
+* Faltaría detallar qué métrica se le informaría finalmente al cliente.
+
+**Nota**: Distinguido
+
+# TP3
+
+* (Pendiente de corrección)
+
+**Nota**: (Pendiente de corrección)
+
 ## Grupo 6
+
+# TP1
 
 * El requirements.txt tiene requerimientos innecesarios que solo funcionan en Windows. Esto es consecuencia de lo que mencionamos en el feedback general, de que probablemente lo generaron haciendo un pip freeze, cosa que no es correcta. Limpienlo para dejar solo las cosas de las que ustedes dependen, y que de esa forma funcione también en otros sistemas operativos.
 
@@ -86,3 +236,25 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 * No aclaran problemas o inconvenientes de tener el target desbalanceado.
 
 **Nota**: Aprobado
+
+# TP2
+
+* El problema que les mencionamos en el TP1 respecto al requirements.txt, sigue presente, impidiendo instalar de forma normal el entorno.
+
+* A la hora de definir las métricas utilizadas, hacen un par de afirmaciones que no son ciertas sobre precision y recall. Quizás es error de redacción, pero como están dichas las cosas, no son verdad. En particular: "Precission que nos interesará ser precisos en los casos en los que queremos estar seguros de hacer una predicción correcta", y "a través de recall nos permitirá que la predicción sea la correcta en la mayoría de los casos". De la forma en la que ustedes tienen el target (1=hace reserva, 0=no hace reserva), precision solo les dice qué porcentaje de predicciones de tipo "hace reserva", acertaron. Y recall les dice del total real de reservas, qué porcentaje detectaron. Ambas cosas no son lo que ustedes definieron en ese párrafo, que básicamente suena en ambas medidas a "queremos acertar en la mayoría de los casos" (lo que sería simplemente accuracy).
+
+* Sobre ese mismo párrafo: es una copia de un TP de otros alumnos del 2019.
+
+* Hay un tema que no queda del todo claro, y es si el error de falso negativo (decir que no va a reservar, pero en realidad reservó), no es un error costoso. No es un problema dejar pasar a un usuario que potencialmente habría hecho una reserva? No es más grave eso, que hacerle publicidad a alguien que al final no reserve? Si fuese cierto, quizás Recall es una medida mucho más importante en este problema, que Precision, o que F-1 englobando a ambas.
+
+* Relacionado a ese punto anterior, no es tan seguro que un MCC de 0.3 o un F-1 score de 0.6 sean un buen resultado, como se dice en las conclusiones (no porque queramos exigirles que logren mejores métricas, pero lo decimos porque en las conclusiones ustedes dicen que esos valores son buenos, y en realidad son relativamente bajos).
+
+* La métrica que están reportando al cliente es sobre el conjunto de test, pero en realidad dijimos que tendría más sentido comunicar validation dado que este dataset no deberían haberlo estado mirando nunca antes en la fase de experimentación.
+
+**Nota**: Aprobado
+
+# TP3
+
+* (Pendiente de corrección)
+
+**Nota**: (Pendiente de corrección)
