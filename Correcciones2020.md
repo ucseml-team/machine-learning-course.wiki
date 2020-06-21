@@ -10,7 +10,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 ## Grupo 1
 
-# TP1
+### TP1
 
 * En el notebook sería importante que arranquen describiendo el problema y lo que van a intentar predecir, que no haya que deducirlo leyendo el resto. Algo super breve, un párrafo o menos, diciendo “tenemos tales datos, y lo que vamos a intentar predecir es tal cosa”.
 
@@ -22,7 +22,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 **Nota**: Aprobado
 
-# TP2
+### TP2
 
 * La elección de precision como métrica, por sí sola, puede generar un poco de ruido. Ejemplo: si tengo precisión del 99% pero recall de 0,01%, tal vez en términos generales preferiría otro modelo que tenga precisión de 95% con recall del 25%. Si bien puede ser que más allá de esto, igualmente se seleccione esa métrica, estaría bueno mencionarlo.
 
@@ -42,7 +42,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 **Nota**: Aprobado
 
-# TP3
+### TP3
 
 * (Pendiente de corrección)
 
@@ -50,7 +50,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 ## Grupo 2
 
-# TP1
+### TP1
 
 * El requirements.txt tiene requerimientos innecesarios que solo funcionan en Windows y versiones super específicas de python. Esto es consecuencia de lo que mencionamos en el feedback general, de que probablemente lo generaron haciendo un pip freeze, cosa que no es correcta. Limpienlo para dejar solo las cosas de las que ustedes dependen, y que de esa forma funcione también en otros sistemas operativos.
 
@@ -60,7 +60,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 **Nota**: Distinguido
 
-# TP2
+### TP2
 
 * El requirements.txt tiene una linea que dice `python==3.7.0`, que impide que se instale usando pip. Recuerden que el requirements.txt lista las libs de terceros a instalar, python no es una lib de python :) Siempre prueben ustedes mismos el requirements.txt antes de entregar, simplemente instalando con pip (`pip install -r requirements.txt`, recomendado con `--user` al final si están en linux).
 
@@ -80,7 +80,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 **Nota**: Distinguido
 
-# TP3
+### TP3
 
 * (Pendiente de corrección)
 
@@ -88,7 +88,7 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 ## Grupo 3
 
-# TP1
+### TP1
 
 * En el notebook sería importante que arranquen describiendo el problema y lo que van a intentar predecir, que no haya que deducirlo leyendo el resto. Algo super breve, un párrafo o menos, diciendo “tenemos tales datos, y lo que vamos a intentar predecir es tal cosa”.
 
@@ -99,7 +99,7 @@ Conclusiones, como “como puede verse, la variable X tiene un gran impacto en l
 
 **Nota**: Aprobado
 
-# TP2
+### TP2
 
 * En el requirements.txt falta la dependencia `sklearn-pandas` que usan en los notebooks.
 
@@ -123,7 +123,7 @@ Conclusiones, como “como puede verse, la variable X tiene un gran impacto en l
 
 **Nota**: Aprobado
 
-# TP3
+### TP3
 
 * (Pendiente de corrección)
 
@@ -131,7 +131,7 @@ Conclusiones, como “como puede verse, la variable X tiene un gran impacto en l
 
 ## Grupo 4
 
-# TP1
+### TP1
 
 * En el notebook sería importante que arranquen describiendo el problema y lo que van a intentar predecir, que no haya que deducirlo leyendo el resto. Algo super breve, un párrafo o menos, diciendo “tenemos tales datos, y lo que vamos a intentar predecir es tal cosa”.
 
@@ -153,7 +153,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Aprobado
 
-# TP2
+### TP2
 
 * Probaron el `requirements.txt` antes de subirlo? Suena a que generaron el contenido del requirements con algo que liste todas las cosas que tienen instaladas, como pip freeze. Eso no es buena idea, genera un montón de problemas al intentar instalar las deps en un entorno nuevo (como los nuestros de los profes). El requirements solo debería contener la lista de libs que ustedes importan y usan, no toooooodo el detalle de las sub-dependencias que ellas tienen, porque eso depende de cada sistema operativo y entorno. Ej: si ustedes usan libsupercool, el requirements debería decir "libsupercool==2.0.0" y nada más. Porque quizás libsupercool tiene subdependencias diferentes en linux y windows, y si ustedes ponen todas las sub-dependencias que ustedes terminaron teniendo, entonces fuerzan a que ese requirements solo funcione en un entorno igual al que ustedes usaron. Esto es algo que ya les comentamos en la entrega anterior (feedback general), porque llevó un buen rato de ir sacando cosas de a una del requirements y probando, hasta que pude instalar las deps :)
 
@@ -181,7 +181,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Aprobado
 
-# TP3
+### TP3
 
 * (Pendiente de corrección)
 
@@ -189,7 +189,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 ## Grupo 5
 
-# TP1
+### TP1
 
 * Sería importante que agreguen un README en el repo, explicando cómo instalar las dependencias extras que no son de pip, o explicarlo al inicio del notebook. Porque tuvimos que investigar por nuestra cuenta cómo hacerlo (era fácil, pero la idea es que funcione todo sin tener que andar adivinando).
 
@@ -197,7 +197,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Distinguido
 
-# TP2
+### TP2
 
 * La coincidencia de `evaluate_model` es super común! se dio en casi todos los grupos :)
 
@@ -213,7 +213,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Distinguido
 
-# TP3
+### TP3
 
 * (Pendiente de corrección)
 
@@ -221,7 +221,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 ## Grupo 6
 
-# TP1
+### TP1
 
 * El requirements.txt tiene requerimientos innecesarios que solo funcionan en Windows. Esto es consecuencia de lo que mencionamos en el feedback general, de que probablemente lo generaron haciendo un pip freeze, cosa que no es correcta. Limpienlo para dejar solo las cosas de las que ustedes dependen, y que de esa forma funcione también en otros sistemas operativos.
 
@@ -237,7 +237,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Aprobado
 
-# TP2
+### TP2
 
 * El problema que les mencionamos en el TP1 respecto al requirements.txt, sigue presente, impidiendo instalar de forma normal el entorno.
 
@@ -253,7 +253,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 **Nota**: Aprobado
 
-# TP3
+### TP3
 
 * (Pendiente de corrección)
 
