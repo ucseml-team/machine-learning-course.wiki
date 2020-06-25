@@ -44,9 +44,11 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 ### TP3
 
-* (Pendiente de corrección)
+* Porque usan Balanced accuracy si ya esta balanceado el dataset?
+* Porque cortaron el entrenamiento en MLP? las curvas muestran que podría seguir mejorando
+* No debieran usar MSE en un problema de clasificación
 
-**Nota**: (Pendiente de corrección)
+**Nota**: Aprobado
 
 ## Grupo 2
 
@@ -82,9 +84,15 @@ Ustedes tienen que armar un txt que solo incluya los paquetes que ustedes necesi
 
 ### TP3
 
-* (Pendiente de corrección)
+* No esta bueno leer todos los datos 2 veces cuando toman el dataset completo o las particiones.
+* Dicen que trabajan con 50% del dataset por limitaciones de hardware... que limitación? Si usan datagenerators no debiera ser problemas de memoria
+* La volumetría de todos los posibles features está en el notebook por algo en especial? No se ve que se use...
+* Podrian haber probado con muchas mas neuronas en MLP
+* Porque probaron mas epocas si se ve que las metricas se estancan en la segunda epoca?
+* Validaron esta afirmación: "Eso último se debe a que la red es capaz de aprender mejor "los grises" (imágenes con cierto grado de relatividad a la hora de ser clasificadas (probabilidades de 0.40-0.60)) en el conjunto de datos de entrenamiento, pero no asi sus pares de test". En el notebook mirando 16 casos mal clasificados, solo 3 caen en esto (no es la mayoria)
+* Muy buena la presentación del notebook
 
-**Nota**: (Pendiente de corrección)
+**Nota**: Distinguido
 
 ## Grupo 3
 
@@ -125,9 +133,11 @@ Conclusiones, como “como puede verse, la variable X tiene un gran impacto en l
 
 ### TP3
 
-* (Pendiente de corrección)
+* Accuracy_score esta afectado por el shuffle para train
+* En la selección del modelo a usar solo consideran la métrica..
+* Tienen partes del código que no se están utilizando.
 
-**Nota**: (Pendiente de corrección)
+**Nota**: Aprobado
 
 ## Grupo 4
 
@@ -183,9 +193,10 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 ### TP3
 
-* (Pendiente de corrección)
+* En lugar de borrar tantas columnas podrian haber enumerado las necesarias al leer el csv
+* No hay que sacar conclusiones mirando un batch
 
-**Nota**: (Pendiente de corrección)
+**Nota**: Aprobado
 
 ## Grupo 5
 
@@ -215,9 +226,11 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 ### TP3
 
-* (Pendiente de corrección)
+* Existe save_model y load_model en Keras, podrían usarlo en lugar de pickle
+* Bien el uso de data augmentation
+* La red demora mucho, probaron si es por el data augmentation?
 
-**Nota**: (Pendiente de corrección)
+**Nota**: Distinguido
 
 ## Grupo 6
 
@@ -255,6 +268,7 @@ También tiene celdas que no corren porque hacen referencia a variables que no e
 
 ### TP3
 
-* (Pendiente de corrección)
+* Miran solo 1 batch (como el grupo 4), pero sacan conclusiones fuertes a partir de ese batch 
+* Tienen partes del código que no se están utilizando.
 
-**Nota**: (Pendiente de corrección)
+**Nota**: Aprobado
