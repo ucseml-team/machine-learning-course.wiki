@@ -1,7 +1,7 @@
 # Machine Learning - UCSE DAR
 
  * **[Grupo de discusión](https://groups.google.com/group/ucse-ml)** (para consultas, debates, etc.)
- * **[Planificación de la materia](https://drive.google.com/open?id=1lFMkVaT61FHwAvB8mIx29Y942EzjngwV)**
+ * **[Planificación de la materia](https://drive.google.com/file/d/1p98NVoSYsyE3_p3wAzf2S1T5ByievDIn/view?usp=sharing)**
 
 # Curso 2020
  * Clases y temas: [[Clases2020]]
