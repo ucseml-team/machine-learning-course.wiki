@@ -3,6 +3,9 @@
  * **[Grupo de discusión](https://groups.google.com/group/ucse-ml)** (para consultas, debates, etc.)
  * **[Planificación de la materia](https://drive.google.com/file/d/1p98NVoSYsyE3_p3wAzf2S1T5ByievDIn/view?usp=sharing)**
 
+# Curso 2021
+* Videos clases remotas: [Videos 2021](https://drive.google.com/drive/folders/1oYUvzLRqRW8YCTgHBLcVEpQekF_Eiyc3)
+
 # Curso 2020
  * Clases y temas: [[Clases2020]]
  * Videos clases remotas: [Videos 2020](https://drive.google.com/drive/folders/1GDVuxMQe_wcqJvpU2zka8rnOajznEtV2?usp=sharing)
