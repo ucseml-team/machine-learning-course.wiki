@@ -4,7 +4,8 @@
  * **[Planificación de la materia](https://drive.google.com/file/d/1p98NVoSYsyE3_p3wAzf2S1T5ByievDIn/view?usp=sharing)**
 
 # Curso 2021
-* Videos clases remotas: [Videos 2021](https://drive.google.com/drive/folders/1oYUvzLRqRW8YCTgHBLcVEpQekF_Eiyc3)
+ * Clases y temas: [[Clases2021]]
+ * Videos clases remotas: [Videos 2021](https://drive.google.com/drive/folders/1oYUvzLRqRW8YCTgHBLcVEpQekF_Eiyc3)
 
 # Curso 2020
  * Clases y temas: [[Clases2020]]
