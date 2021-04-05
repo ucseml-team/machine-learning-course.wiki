@@ -3,7 +3,7 @@
 | Fecha | Clase | Temas | Hitos | Parciales | Contenido Parcial |
 |-------|-------|-------|-------|-----------|-------------------|
 | 15/03 | 	1	| Intro Asignatura y Herramientas básicas. EDA	| 	Pedir instalación herramientas básicas	| 		| 		| 
-| 22/03	| 	2	| Intro Modelos. Evaluación de performance	| 	Enunciado TP 1	| 		| 		| 
+| 22/03	| 	2	| Intro Modelos. Preprocessing. Evaluación de performance	| 	Enunciado TP 1	| 		| 		| 
 | 29/03	| 	3	| Aprendizaje Supervisado. Regresion lineal y logística. KNN	| 		| 	1	| 	Analitica de datos, evaluacion de performance	| 
 |  5/04 | 	4	| Árboles de decisión y ensembles	| 		| 	2	| 	SL, reg lin, reg log, knn	| 
 | 12/04 | 	5	| Feature engineering. Reducción de dimensionalidad. Intro sk-learn.	| <ul><li>Entrega TP 1</li><li>Enunciado TP 2</li></ul>	| 3	| 	Arboles y ensembles	| 
