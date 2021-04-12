@@ -45,6 +45,5 @@
  * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
  * [Intro herramientas basicas](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro_herramientas_basicas.ipynb)
  * [Intro sklearn](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/intro_sklearn.ipynb)
- * [TP 1: Análisis Exploratorio de Datos](TP1_2020)
- * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2020)
- * [TP 3: Computer Vision](TP3_2020)
+ * [TP 1: Análisis Exploratorio de Datos](TP1_2021)
+ * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2021)
