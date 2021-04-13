@@ -20,6 +20,7 @@
  * Clases y temas: [[Clases2018]]
  
 # Slides:
+ * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
  * [Intro](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro.ipynb)
  * [Metrics](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/metrics.ipynb)
  * [Preprocessing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/preprocessing.ipynb)
@@ -27,11 +28,12 @@
  * [Linear Regression - Gradient Descent](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/linear_regression.ipynb)
  * [Logistic Regression](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/logistic_regression.ipynb)
  * [K Nearest Neighbors](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/k_nn.ipynb)
- * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
  * [Decision Trees](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/decision_trees.ipynb)
  * [Ensembles](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
- * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
  * [Feature engineering](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/feature_engineering.ipynb)
+ * [Dimensionality reduction](https://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/dimensionality_reduction.ipynb) 
+
+ * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
  * [Computer Vision](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
  * [Recommender Systems](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/recommender_systems.ipynb)
  * [Natural Language Processing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
