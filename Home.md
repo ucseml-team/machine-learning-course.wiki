@@ -51,3 +51,4 @@
  * [Intro Keras vieja, usando pandas en vez de datasets de Keras](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/profes_classifier/vieja_version_con_dataframe.ipynb)
  * [TP 1: Análisis Exploratorio de Datos](TP1_2021)
  * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2021)
+ * [TP 3: Redes Neuronales](TP3_2021)
