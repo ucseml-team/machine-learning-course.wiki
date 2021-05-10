@@ -47,5 +47,7 @@
  * [Prueba de entorno](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/prueba_entorno.ipynb)
  * [Intro herramientas basicas](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro_herramientas_basicas.ipynb)
  * [Intro sklearn](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/intro_sklearn.ipynb)
+ * [Intro Keras](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/profes_classifier/profes_classifier.ipynb)
+ * [Intro Keras vieja, usando pandas en vez de datasets de Keras](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/profes_classifier/vieja_version_con_dataframe.ipynb)
  * [TP 1: Análisis Exploratorio de Datos](TP1_2021)
  * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2021)
