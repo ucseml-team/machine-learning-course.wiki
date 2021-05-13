@@ -121,6 +121,28 @@
 
 ### TP2
 
+* Se debe elegir y definir una métrica de performance a utilizar para evaluar los modelos. Fundamentar la elección de la métrica.
+
+    * Dan 2 métricas y debieran elegir una. La explicación de F1 no es correcta.
+    * Quizas recall sea interesante de analizar dado el problema...
+
+* Se debe aplicar alguna técnica de feature engineering para mejorar la data de entrada a los modelos, y mostrar la comparativa de los resultados obtenidos en cada caso. Si no es posible o útil, fundamentar el motivo por el cual no se realizará.
+    * para features binarias, sin nulos, no seria necesario un OneHotEncoder 
+    * Están bien trabajadas las features categóricas ordinales, aunque eso no se llaman "binning". A estas features podría resultar conveniente standarizarlas...
+
+* Por cada modelo, se debe entrenarlo y evaluar su comportamiento con la métrica elegida. Sacar conclusiones respecto a los motivos por los cuales el modelo funciona bien o mal.
+    * Esta bien en las conclusiones que utilicen Precision y Recall junto a las observaciones del desbalanceo original
+    * 
+
+* Se deben utilizar técnicas que garanticen que los modelos no están sobreentrenando sin que nos demos cuenta.
+    * Hacen split del dataset en 60/20/20. Corrijan la descripción que dice 60% train y 50% test y validación (magia, el proceso produce un 10% extra de datos :p)
+
+* Determinar el valor final de la métrica que podría ser informado al cliente, utilizando técnicas que permitan obtener un valor lo más realista posible. Fundamentar.
+
+    * La elección del  modelo debiera hacerse en base a validation, el reporte utilizando test es correcto.
+    * Que serían "valores confiables" y porque no fueron alcanzados?
+
+
 **Nota**: 
 
 ### TP3
