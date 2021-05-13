@@ -81,8 +81,33 @@
 **Nota**: 
 
 ### TP2
+* Se debe elegir y definir una métrica de performance a utilizar para evaluar los modelos. Fundamentar la elección de la métrica.
 
-**Nota**: 
+    * Elegir como métrica "Precision" tiene el inconveniente de que solo me cuenta una parte de la historia. Lo correcto sería buscar un balance entre Precision y Recall
+
+* Se debe aplicar alguna técnica de feature engineering para mejorar la data de entrada a los modelos, y mostrar la comparativa de los resultados obtenidos en cada caso. Si no es posible o útil, fundamentar el motivo por el cual no se realizará.
+
+    * Dicen aplicar binning, pero no lo hacen.
+    * Aplican OneHotEncoder a features binarias
+    * No comentan que utilizan predictores para la imputación de nulos, lo cual podría ser muy bueno si en el dataset existieran nulos...
+
+* Por cada modelo, se debe entrenarlo y evaluar su comportamiento con la métrica elegida. Sacar conclusiones respecto a los motivos por los cuales el modelo funciona bien o mal.
+
+    * Bien la interpretación de las variables en la RL. Si la detección es de usuarios falsos, lo común sería que la clase positiva sea "Usuario Falso", igual se podría aclarar mejor en algún lado.
+    * Hay un typo cuando limitan los árboles a max_depth=10 dicen "84% de precision en train" y debiera decir en validation.
+    * 
+
+* Se deben utilizar técnicas que garanticen que los modelos no están sobreentrenando sin que nos demos cuenta.
+    * Dividen el dataset en Train, Val, Test, 60/20/20
+    * Dicen mirar la matriz de confusión y en realidad lo que se hace es comparar los resultados (quizas con la matriz de confusion) entre los datasets de train y validation
+    * Muy buenos los gráficos de curvas de aprendizaje para elegir hyperparámetros (hay detalles en los nombres de los ejes...)
+    
+
+* Determinar el valor final de la métrica que podría ser informado al cliente, utilizando técnicas que permitan obtener un valor lo más realista posible. Fundamentar.
+    * La elección es la correcta, pero no queda claro mirando que dataset la hacen (pareciera que eligen en base al valor de test, lo cual sería incorrecto)
+    * La conclusión "va a acertar un 85% de las veces cuando prediga que una cuenta es falsa" es incorrecta; en principio debido a lo que mencionamos antes de que la clase positiva es Usuario Real. 85% de las veces que el modelo dice 1 (predigo que el usuario es REAL) está acertado. 
+
+**Nota**: Aprobado, pero deben corregir el problema con la metrica
 
 ### TP3
 
