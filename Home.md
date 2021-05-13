@@ -6,6 +6,7 @@
 # Curso 2021
  * Clases y temas: [[Clases2021]]
  * Videos clases remotas: [Videos 2021](https://drive.google.com/drive/folders/1oYUvzLRqRW8YCTgHBLcVEpQekF_Eiyc3)
+ * Grupos: [[Grupos-2021]]
 
 # Curso 2020
  * Clases y temas: [[Clases2020]]
