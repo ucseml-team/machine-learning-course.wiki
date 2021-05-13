@@ -44,7 +44,31 @@
 
 ### TP2
 
-**Nota**: 
+* Se debe elegir y definir una métrica de performance a utilizar para evaluar los modelos. Fundamentar la elección de la métrica.
+
+    * Ok
+
+* Se debe aplicar alguna técnica de feature engineering para mejorar la data de entrada a los modelos, y mostrar la comparativa de los resultados obtenidos en cada caso. Si no es posible o útil, fundamentar el motivo por el cual no se realizará.
+
+    * Eligen hacer "binning" de valores, lo cual no siempre es útil. Al margen de esto, el binning se realiza para quitar información que podría considerarse "ruido" y debe hacerse a conciencia para cada variable. Por ejemplo, hacer un *round(1)* no siempre tiene el mismo efecto, en variables como la edad no hace nada mientras que en 3PAr quita mucha variabilidad (depende mucho del rango de variación de las variables).
+    * Crearon un mapper usando RobustScaler pero nunca lo usan... tenian outliers en sus datos?
+    
+    * Es correcto el método de comparación respecto de la aplicacion o no de la técnica de bining
+
+* Por cada modelo, se debe entrenarlo y evaluar su comportamiento con la métrica elegida. Sacar conclusiones respecto a los motivos por los cuales el modelo funciona bien o mal.
+
+    * Concluyen que un 67% es malo pero no dan idea del porque.
+    * Utilizaron Knn con 51 variables, sin analizar outliers ni hacer algún preprocesamiento para evitarlos
+    * En Gradient boosting probaron solo con max_depth=3
+
+* Se deben utilizar técnicas que garanticen que los modelos no están sobreentrenando sin que nos demos cuenta.
+    * Algunas explicaciones de parametros para que los modelos no sobreentrenen no son correctas, por ejemplo, max_iter = 3000 no es un parametro que surta efecto en este caso.
+    * No mencionan que utilizaron un split en train, validation, test y que con eso se daban cuenta si habia sobreentrenamiento.
+
+* Determinar el valor final de la métrica que podría ser informado al cliente, utilizando técnicas que permitan obtener un valor lo más realista posible. Fundamentar.
+    * Esta bien elegir con Validation e informar Test; el hecho de que la métrica en test sea *mejor* que en validation debiera haberles hecho ruido... En este caso la diferencia es mínima y no hay problema, pero no es un dato a destacar...
+
+**Nota**: Aprobado
 
 ### TP3
 
