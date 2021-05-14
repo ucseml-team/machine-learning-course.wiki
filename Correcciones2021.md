@@ -4,7 +4,7 @@
 
 ### TP1
 
-Nota: Destacado
+**Nota**: Destacado
 
 Observaciones:
 
@@ -16,7 +16,7 @@ Observaciones:
 
 ### TP1
 
-Nota: Aprobado
+**Nota**: Aprobado
 
 Observaciones:
 
@@ -33,7 +33,7 @@ Observaciones:
 
 ### TP1
 
-Nota: Destacado
+**Nota**: Destacado
 
 Observaciones:
 
@@ -44,7 +44,7 @@ Observaciones:
 
 ### TP1
 
-Nota: Destacado
+**Nota**: Destacado
 
 Observaciones:
 
