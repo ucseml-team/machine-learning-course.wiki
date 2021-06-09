@@ -38,6 +38,19 @@ Observaciones:
 * Determinar el valor final de la métrica que podría ser informado al cliente, utilizando técnicas que permitan obtener un valor lo más realista posible. Fundamentar.
     * La elección de gradient boosting por ser el más "completo" no es la mejor; la elección debiera basarse en los resultados y quizás en custiones de complejidad/performance. Teniendo en cuenta la métrica elegida y que LR o Gradient Boosting tienen valores muy similares, yo hubiese escogido LR dada su menor complejidad.
 
+### TP3
+
+**Nota**: Aprobado
+
+Observaciones: 
+
+* Por qué llevaron las imágenes a ese tamaño en particular dado que no pareciera guardar relación con el análisis que hicieron?
+* No pensaron en seguir entrenando dado que veían que test mejoraba con las épocas?
+* Ya lo comentamos en clases, pero la salida de la red no está modelada correctamente para el problema que tienen (es binario y proponen posibles combinaciones que no tienen aplicación práctica; ejemplo: la red podría predecir 0-0).
+* No pensaron en utilizar filtros de mayor tamaño para la CNN?
+* La construcciones de los paths de las imágenes tal como la tienen armada solo funciona en Windows
+* Felicitaciones, fueron el único grupo que generó correctamente las dependencias necesarias :)
+
 ## Grupo 2
 
 ### TP1
@@ -86,6 +99,19 @@ Observaciones:
 * Determinar el valor final de la métrica que podría ser informado al cliente, utilizando técnicas que permitan obtener un valor lo más realista posible. Fundamentar.
     * Esta bien elegir con Validation e informar Test; el hecho de que la métrica en test sea *mejor* que en validation debiera haberles hecho ruido... En este caso la diferencia es mínima y no hay problema, pero no es un dato a destacar...
 
+### TP3
+
+**Nota**: Aprobado
+
+Observaciones:
+* Dejaron el requirements sin versiones !
+* Subieron las imágenes al repo, esto está súper mal !. Ya les dijimos más de una vez que tienen que verificar a conciencia lo que agregan en cada commit. Eliminarlos tampoco los saca de la historia, con lo cual el repo sigue teniendo un tamaño considerable.
+* La variable model_cnn_3 no está definida en show_and_predict_mlp
+* La construcciones de los paths de las imágenes tal como la tienen armada solo funciona en Windows
+* Ya lo comentamos en clases, pero la salida de la red no está modelada correctamente para el problema que tienen (es binario y proponen posibles combinaciones que no tienen aplicación práctica; ejemplo: la red podría predecir 0-0).
+* No pensaron en utilizar filtros de mayor tamaño para la CNN?
+* No está claro como mejoraría el modelo en el segundo punto que proponen utilizando "Data Augmentation"
+
 
 ## Grupo 3
 
@@ -127,6 +153,16 @@ Observaciones:
     * La elección es la correcta, pero no queda claro mirando que dataset la hacen (pareciera que eligen en base al valor de test, lo cual sería incorrecto)
     * La conclusión "va a acertar un 85% de las veces cuando prediga que una cuenta es falsa" es incorrecta; en principio debido a lo que mencionamos antes de que la clase positiva es Usuario Real. 85% de las veces que el modelo dice 1 (predigo que el usuario es REAL) está acertado. 
 
+### TP3
+
+**Nota**: Aprobado
+
+Observaciones:
+* Usan dependencias que no están en el requirements (skimage, tensorflow)
+* No pensaron en seguir entrenando dado que veían que test mejoraba con las épocas?
+* Por qué decidieron combinar distintas funciones de activación en la CNN? Estaría bueno que lo justifiquen.
+* No pensaron en utilizar filtros de mayor tamaño para la CNN?
+* Ya lo comentamos en clases, pero la salida de la red no está modelada correctamente para el problema que tienen (es binario y proponen posibles combinaciones que no tienen aplicación práctica; ejemplo: la red podría predecir 0-0).
 
 ## Grupo 4
 
@@ -164,3 +200,16 @@ Observaciones:
 
     * La elección del  modelo debiera hacerse en base a validation, el reporte utilizando test es correcto.
     * Que serían "valores confiables" y porque no fueron alcanzados?
+
+### TP3
+
+**Nota**: Aprobado
+
+Observaciones:
+* Dejaron el requirements sin versiones y faltan dependencias (tensorflow, PIL, etc.)!
+* La lógica que tienen para analizar la distribución de las imágenes hace que todas las imágenes queden abiertas al mismo tiempo. Tengan cuidado con esto!.
+* Por qué dicidieron utilizar las imágenes en escala de grises en la CNN?
+* No probaron usar más epochs en el entrenamiento? 1 es muy poco
+* No pensaron en utilizar filtros de mayor tamaño para la CNN?
+* Ya lo comentamos en clases, pero la salida de la red no está modelada correctamente para el problema que tienen (es binario y proponen posibles combinaciones que no tienen aplicación práctica; ejemplo: la red podría predecir 0-0).
+* El primer párrafo de las conclusiones incluye cosas que son difícil de aseverar con los datos y visualizaciones que están mostrando. Si bien son cosas que se podrían inferir (potenciales hipótesis) no deberían ser consideradas como conclusiones del trabajo. Por otra parte, hay cosas en este párrafo que no están del todo bien: en qué se basan para decir que MLP es más complejo?
