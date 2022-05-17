@@ -21,9 +21,14 @@ Integrantes.
 
 ### TP2
 
-**Nota**: 
+**Nota**: Aprobado
 
 **Observaciones**:
+
+* La elección de la métrica está bien, aunque no mencionan nada respecto al problema que podría generar el desbalanceo (que en su caso es menor).
+* El procesamiento aplicado a la variable "anual_income" no es del todo incorrecto, pero la variable 'social_class' que crean es de tipo ordinal (podrían haberla dejado como estaba en lugar de hacer OHE). Hubiese estado bueno probar otras técnicas de FE sobre esa misma variable, u otras.
+* Recuerden que para la exploración de hiper-parámetros pueden usar grid_search.
+
 
 ### TP3
 
@@ -55,9 +60,16 @@ Integrantes.
 
 ### TP2
 
-**Nota**: 
+**Nota**: Aprobado
 
 **Observaciones**:
+
+* El formato de entrega se respetó, pero ojo que post-entrega rompieron el requirements (tiene **collections** y **warnings**, que no son paquetes de pip).
+* La elección de la métrica está bien, se podría mencionar también que utilizar esa sola podría ser confuso (si bien algo mencionan, no aclaran el motivo de manera precisa). La justificación es que si el modelo tiene una precisión perfecta, no nos dice nada respecto a cuántos casos está encontrando realmente (si lo hace con muy pocos, tal vez el modelo no sirve).
+* La justificación que dieron no es correcta respecto a por qué no hicieron "feature engineering". Podrían haber probado la utilización de QuantileTransformer incluso con datos que no sean decimales. También podrían haber pensando en extraer features a partir de otras, utilizando las hipótesis del TP 1 por ejemplo. Por qué decidieron no utilizar la variable "default"?
+* La sección "OVERFITTING" tiene varios errores: lo que muestran en el eje **y** es accuracy, y no precision. Esto deberían haberlo notado debido a los valores previos. Al usar accuracy en lugar de precision, las conclusiones que sacan no aportan mucho, porque lo que están viendo en muchos casos es que el modelo predice siempre la clase mayoritaria (al igual que pasaba antes). En todos los gráficos también está mal el eje **x** (dice cantidad de vecinos pero eso es válido solo para kNN). En el punto "Curva para Árbol de decisión" hay un error, se menciona que el modelo es KNN pero en realidad son árboles. En ese mismo gráfico el valor no cae a 0 como dicen, está en 0.89 que es cercano al valor inicial en términos numéricos.
+* La selección del mejor modelo se hizo mirando el conjunto de test, recuerden que para evitar introducir un sesgo se debería evitar esto y usar solo train y validation (luego test únicamente para informar un valor final esperado).
+* Recuerden que para la exploración de hiper-parámetros pueden usar grid_search.
 
 ### TP3
 
@@ -85,9 +97,13 @@ Integrantes.
 
 ### TP2
 
-**Nota**: 
+**Nota**: Aprobado
 
 **Observaciones**:
+
+* Realizaron la separación de los distintos conjuntos, pero en su caso el dataset ya tenía un conjunto de test. Podrían haberlo utilizado y partir train en 2 simplemente.
+* Recuerden que para la exploración de hiper-parámetros pueden usar grid_search.
+
 
 ### TP3
 
@@ -118,9 +134,15 @@ Integrantes.
 
 ### TP2
 
-**Nota**: 
+**Nota**: Aprobado
 
 **Observaciones**:
+
+* La elección de la métrica está bien, pero no aclaran nada de que mirar solamente precision puede ser confuso. Si el modelo dice muy pocas veces True y acierta, la métrica podría dar muy alta a pesar de que tal vez no es útil.
+* Para realizar la ingeniería de variables, se podría haber utilizado el QuantileTransformer que provee sklearn directamente. La distribución resultante es uniforme en la mayoría de los casos, a pesar de que dicen que podría ser normal o uniforme.
+* Las conclusiones sobre los experimentos en general están bien, pero la exploración de hiper-parámetros se puede hacer para intentar mejorar los resultados y no corregir "problemas" del modelo únicamente.
+* La selección del mejor modelo se hizo mirando el conjunto de test, recuerden que para evitar introducir un sesgo se debería evitar esto y usar solo train y validation (luego test únicamente para informar un valor final esperado).
+* Recuerden que para la exploración de hiper-parámetros pueden usar grid_search.
 
 ### TP3
 
@@ -147,9 +169,14 @@ Integrantes.
 
 ### TP2
 
-**Nota**: 
+**Nota**: Aprobado (entregado fuera de plazo)
 
 **Observaciones**:
+
+* Se respetó el formato de entrega, aunque había un error un una celda que no permitía la ejecución completa.
+* La elección de la métrica está bien, pero no se aclara nada de que mirar solamente recall puede ser confuso. Si el modelo dice siempre True, la métrica podría dar muy alta a pesar de que tal vez no es útil.
+* La comprobación entre la utilización o no de las técnicas de FE se hace mirando los resultados en el conjunto de entrenamiento. Se debería analizar mirando validation, para ver si la técnica no hace que el modelo sobre-entrene.
+* Para comparar los distintos modelos ssucede algo similar a lo que ocurrió con la comparativa de usar o no FE: se sacan conclusiones mirando el conjunto de train únicamente. Además de esto, cuando se analizan los valores de los distintos hiper-parámetros, se verifica los resultados contra el conjunto de test. Esto no es correcto tampoco, debería usarse para reportar los valores finales únicamente.
 
 ### TP3
 
