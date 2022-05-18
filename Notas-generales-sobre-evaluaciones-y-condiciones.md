@@ -18,6 +18,6 @@
 * Si se alcanza la fecha de entrega + 3 días y el correspondiente TP no es entregado, el mismo será considerado Reprobado, lo cual implica recursar la materia.
 * En caso de entregar un TP fuera de término, será requisito adicional para promocionar hacer el punto denotado como opcional en el TP3. 
 
-## Detalles de correción
+## Detalles de corrección
 
 * [Método de corrección de multiple-choices](https://www.flubaroo.com/hc/partial-credit-on-checkbox-questions)
