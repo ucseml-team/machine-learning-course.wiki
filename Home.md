@@ -2,6 +2,7 @@
 
  * **[Grupo de discusión](https://groups.google.com/group/ucse-ml)** (para consultas, debates, etc.)
  * **[Planificación de la materia](https://drive.google.com/file/d/1p98NVoSYsyE3_p3wAzf2S1T5ByievDIn/view?usp=sharing)**
+ * [Método de corrección de multiple-choices](https://www.flubaroo.com/hc/partial-credit-on-checkbox-questions)
 
 # Curso 2022
  * Clases y temas: [[Clases2022]]
