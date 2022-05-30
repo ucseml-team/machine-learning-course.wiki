@@ -8,7 +8,7 @@
 ### Para promocionar
 
 * Aprobar los 3 TPs
-* Aprobar (>=60%) el 100% de los parciales
+* Aprobar (>=60%) el 100% de los parciales o recuperatorios
 * Promocionar (>=80%) el 80% de los parciales o recuperatorios
 
 ### Respecto de los TPs
