@@ -32,9 +32,13 @@ Integrantes.
 
 ### TP3
 
-**Nota**: 
+**Nota**: Destacado
 
 **Observaciones**:
+
+* Excelente trabajo, muy bien organizado y estructurado. Las conclusiones son claras y acertadas. 
+* Hubiese estado bueno que incorporen en cada experimento la medida final para el dataset de train y test, de forma que sea más fácil evaluar analíticamente los valores. 
+* La normalización no hubiese sido del todo necesaria dado que todas las imágenes están en el mismo rango.
 
 ## Grupo 2
 
@@ -73,9 +77,13 @@ Integrantes.
 
 ### TP3
 
-**Nota**: 
+**Nota**: Aprobado
 
 **Observaciones**:
+
+* El trabajo está bastante bien, aunque no respetaron lo que se pedía de subir el último commit con las salidas del notebook. Además de eso, rompieron el requeriments.txt nuevamente (sklearn). 
+* La normalización no hubiese sido del todo necesaria dado que todas las imágenes están en el mismo rango. 
+* Faltan algunas conclusiones respecto a las comparativas de modelos, y lo que se veía en las gráficas daba para argumentar decisiones de qué convenía explorar, etc. Si bien exploraron variar el dropout, también se podrían haber explorado más combinaciones de capas, filtros, tamaños de filtros, etc.
 
 ## Grupo 3
 
@@ -107,9 +115,16 @@ Integrantes.
 
 ### TP3
 
-**Nota**: 
+**Nota**: Destacado
 
 **Observaciones**:
+
+* Excelente trabajo, muy bien con la profundidad que trataron y pensaron las distintas alternativas. Muy bien también por explorar conceptos y teorías no mencionadas en clase. 
+* La teoría dice que se puede aproximar cualquier función con una sola capa, no una sola neurona. 
+* Faltaría la conclusión sobre qué learning_rate es más conveniente utilizar. 
+* Hay algunos typos y textos en las conclusiones que no corresponden. 
+* Cuando van a probar el tamaño del filtro, por qué no se utilizó el número de filtros que mejores resultados dió?. 
+* Tiene sentido un kernel de (1, 1)?.
 
 ## Grupo 4
 
@@ -146,9 +161,14 @@ Integrantes.
 
 ### TP3
 
-**Nota**: 
+**Nota**: Aprobado
 
 **Observaciones**:
+
+* El trabajo en general está bien, pero las conclusiones son muy breves. Tampoco se exploraron distintas configuraciones para cada arquitectura. 
+* La normalización no hubiese sido del todo necesaria dado que todas las imágenes están en el mismo rango.
+* Hay errores en la redacción. 
+* No se incluyó la visualización de 2 imágenes de cada tipo con aciertos y errores, tal como se pedía en el enunciado. Tampoco hay una comparativa de cómo funcionaron los modelos por cada clase.
 
 ## Grupo 5
 
@@ -180,6 +200,10 @@ Integrantes.
 
 ### TP3
 
-**Nota**: 
+**Nota**: Destacado
 
 **Observaciones**:
+
+* Muy buen trabajo!. Las conclusiones son en general acertadas y elaboradas. Bien con la justificación de la métrica seleccionada!
+* Hubo un error en la descripción de las imágenes, son de 28x28 y no de 25x25. 
+* Hay que tener cuidado al sacar algunas conclusiones (ejemplo: "Si se seguiria entrenando problamente se mejore la métrica pero no mucho mas."), en todo caso hay que justificar por qué.
