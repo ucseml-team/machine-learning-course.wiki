@@ -28,8 +28,9 @@
  * Clases y temas: [[Clases2018]]
  
 # Slides:
- * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
  * [Intro](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro.ipynb)
+ * [Exploratory data analysis](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/titanic/EDA.ipynb)
+ * [Intro Modelos](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/intro-general-modelos.ipynb)
  * [Metrics](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/metrics.ipynb)
  * [Preprocessing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/preprocessing.ipynb)
  * [Supervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/supervised_learning.ipynb)
