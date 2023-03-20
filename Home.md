@@ -4,6 +4,11 @@
  * **[Planificación de la materia](https://drive.google.com/file/d/1p98NVoSYsyE3_p3wAzf2S1T5ByievDIn/view?usp=sharing)**
  * [[Notas generales sobre evaluaciones y condiciones]]
 
+# Curso 2023
+ * Clases y temas: [[Clases2023]]
+ * Grupos: [[Grupos 2023]]
+ * Correcciones: [[Correcciones2023]]
+
 # Curso 2022
  * Clases y temas: [[Clases2022]]
  * Grupos: [[Grupos 2022]]
