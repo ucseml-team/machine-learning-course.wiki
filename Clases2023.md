@@ -5,3 +5,4 @@
 | 13/03 | 	1	| Intro asignatura y herramientas básicas. EDA	| 	Pedir instalación herramientas básicas	| 		| 		| 
 | 20/03	| 	2	| Intro modelos. Pre-procesado. Evaluación de rendimiento. Presentación de casos.	| 	Enunciado TP 1	| 		| 		| 
 | 27/03	| 	3	| Aprendizaje supervisado. Regresión lineal. Regresión logística.	| 		| 	1	| 	Intro, evaluación de rendimiento y pre-procesado de datos.	| 
+| 03/04	| 	4	| kNN. Árboles de decisión. Intro sklearn.	| 		| 	2	| 	Aprendizaje supervisado. Regresión lineal. Regresión logística.	| 
