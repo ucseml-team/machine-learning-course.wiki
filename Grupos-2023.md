@@ -18,24 +18,22 @@ Repo: -
 
 ## Grupo 4
 
-Integrantes: Musso, Manzo y Spahn
+Integrantes: Aiassa, Fassanelli, Palmieri
 
 Repo: -
 
 ## Grupo 5
 
-Integrantes: Aiassa, Fassanelli, Palmieri
+Integrantes: Bressan, Giovannini
 
 Repo: -
 
 ## Grupo 6
 
-Integrantes: Bressan, Giovannini
+Integrantes: Cravero, Pautasso
 
 Repo: -
 
 ## Grupo 7
 
-Integrantes: Cravero, Pautasso
-
-Repo: -
+Integrantes: Boschetto, Fornasero
