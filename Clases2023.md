@@ -6,3 +6,4 @@
 | 20/03	| 	2	| Intro modelos. Pre-procesado. Evaluación de rendimiento. Presentación de casos.	| 	Enunciado TP 1	| 		| 		| 
 | 27/03	| 	3	| Aprendizaje supervisado. Regresión lineal. Regresión logística.	| 		| 	1	| 	Intro, evaluación de rendimiento y pre-procesado de datos.	| 
 | 03/04	| 	4	| kNN. Árboles de decisión. Intro sklearn.	| 		| 	2	| 	Aprendizaje supervisado. Regresión lineal. Regresión logística.	| 
+| 10/04	| 	5	| Ensembles. Feature engineering. Reducción de dimensionalidad	| 		| 	3	| 	kNN. Árboles de decisión. Intro sklearn.	| 
