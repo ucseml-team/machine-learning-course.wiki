@@ -6,7 +6,7 @@
 
 # Curso 2023
  * Clases y temas: [[Clases2023]]
- * Grupos: [[Grupos2023]]
+ * Grupos: [[Grupos 2023]]
  * Correcciones: [[Correcciones2023]]
  * Consignas TPs:
     * [[TP1_2023]]
