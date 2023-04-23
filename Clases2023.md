@@ -8,3 +8,4 @@
 | 03/04	| 	4	| kNN. Árboles de decisión. Intro sklearn.	| 		| 	2	| 	Aprendizaje supervisado. Regresión lineal. Regresión logística.	| 
 | 10/04	| 	5	| Ensembles. Feature engineering. Reducción de dimensionalidad	| 	Enunciado TP 2	| 	3	| 	kNN. Árboles de decisión. Intro sklearn.	| 
 | 17/04	| 	6	| Aprendizaje no supervisado. Detección de anomalías.	| 	Presentación TP 1	| 	4	| 	Ensembles. Feature engineering. Reducción de dimensionalidad	| 
+| 24/04	| 	7	| Redes neuronales. Perceptrón Multicapa (MLP). Intro keras.	| 		| 	5	| 	Aprendizaje no supervisado. Detección de anomalías.	| 
