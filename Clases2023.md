@@ -9,3 +9,6 @@
 | 10/04	| 	5	| Ensembles. Feature engineering. Reducción de dimensionalidad	| 	Enunciado TP 2	| 	3	| 	kNN. Árboles de decisión. Intro sklearn.	| 
 | 17/04	| 	6	| Aprendizaje no supervisado. Detección de anomalías.	| 	Presentación TP 1	| 	4	| 	Ensembles. Feature engineering. Reducción de dimensionalidad	| 
 | 24/04	| 	7	| Redes neuronales. Perceptrón Multicapa (MLP). Intro keras.	| 		| 	5	| 	Aprendizaje no supervisado. Detección de anomalías.	| 
+| 15/05	| 	8	| Intro CV. Redes convolucionales. Transfer learning. Zoo. Modelos generativos en NLP (ideas básicas ChatGPT). 	|   Entrega TP 2. Enunciado TP 3 		| 	 	| 	 	| 
+| 22/05	| 	9	| Sistemas de recomendación. Aprendizaje por refuerzo	| 	Presentación TP 2	| 	6	| 	NN, MLP, GANs, autoencoders. CNN. Transfer learning	| 
+| 29/05	| 	10	| Procesamiento de lenguaje natural y audio.	| 		| 	7	| 	Sistemas de recomendación. Aprendizaje por refuerzo	| 
