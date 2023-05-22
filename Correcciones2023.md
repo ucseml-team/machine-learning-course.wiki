@@ -25,6 +25,21 @@ Integrantes.
 * Crearon una variable nueva, pero no justificaron por qué tendría sentido hacerlo.
 
 
+### TP2
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* El notebook tiene un error al querer mostrar uno de los árboles generados (no agregaron graphviz al requirements.txt).
+* Hubiese estado bueno que exploren parámetros en gradient boosting también usando grid_search. No notaron que si aumentaban la cantidad de estimadores, los resultados podrían mejorar?.
+* En general no se observa que incluyan conclusiones respecto a por qué los parámetros resultantes son los que mejor funcionan en cada modelo.
+* En el caso del grid search con árboles no tiene sentido, le están pasando simplemente un valor fijo por cada parámetro. Además, eligieron random_state como un parámetro para el modelo?. Pareciera que no investigaron para que sirve cada parámetro.
+* La conclusión sobre los diagramas de dispersión es correcta, no obstante se hubiese esperado que prueben hacer algo diferente para intentar ver si el modelo tenía ciertos patrones en los errores. Ejemplo: generar un gráfico por cada tipo de error, hacerlo con un porcentaje random de los datos, etc."
+
+***
+
+
 
 ## Grupo 2
 
@@ -44,6 +59,22 @@ Integrantes.
 * El desbalance que notan es correcto, pero no necesariamente implicaría "underfitting". Hay que tener cuidado con la métrica que van a elegir.
 * Podrían haber normalizado los tiempos de vuelta por circuito para comparar valores diferentes. Por otro lado, en muchos de los gráficos cuando analizan la relación de una variable de entrada con la de salida, pareciera que lo que en realidad querían ver es el porcentaje o relación podios, más que la cantidad. Por qué no graficaron eso directamente?.
 * No consideraron crear nuevas variables en base a los datos disponibles o no se les ocurrió ninguna?
+
+### TP2
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Muy bien usado el cumsum para calcular las features históricas.
+* En un punto mencionan que hacer búsqueda de hiper parámetros es buena práctica para reducir el overfitting en los modelos. Eso no es necesariamente así, debido a que si los parámetros que se seleccionan no eliminan o incluso peor, favorecen, el sobre-entrenamiento, se estaría igualmente incluyendo dicho efecto.
+* En la exploración de hiper-parámetros no contemplaron ver si dándole distintos pesos a las clases los resultados mejoran, debido al desbalanceo de los datos.
+* No mencionan conclusiones respecto al uso de PCA o no, en términos de métricas, desempeño, interpretabilidad del modelo, etc.
+* El uso de los distintos conjuntos de datos pareciera que no quedó del todo claro. La idea era que utilicen train y validation para entrenar y luego ver como funciona el modelo en un conjunto de datos que no vio, y a su vez poder contrastar entre los distintos modelos. Ahí podían detectar overfitting por ejemplo, que es algo que en algunos modelos se dio pero no lo destacaron. Finalmente, cuando queremos arriesgar un valor de cómo va a funcionar el modelo en general, la idea era que reporten el valor de test (dado que el valor de validation ya lo estuvieron usando para elegir el modelo).
+
+
+***
+
 
 
 ## Grupo 3
@@ -67,6 +98,24 @@ Integrantes.
 * Los hallazgos presentados no son tal cosa, están describiendo características del problema que ya introdujeron previamente.
 
 
+### TP2
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* La justificación de las métricas elegidas es correcta, pero por qué no usar f1?
+* Por qué se limitaron a hacer la exploración de hiper-parámetros al conjunto sin las variables creadas por ustedes?
+* En la exploración de hiper-parámetros no contemplaron ver si dándole distintos pesos a las clases los resultados mejoran, debido al desbalanceo de los datos.
+* En general no se observa que incluyan conclusiones respecto a por qué los parámetros resultantes son los que mejor funcionan en cada modelo.
+* Hay modelos que están sobre-entrenando claramente, pero no es algo que hayan detectado.
+* En un punto mencionan que hacer búsqueda de hiper-parámetros es buena práctica para reducir el overfitting en los modelos. Eso no es necesariamente así, debido a que si los parámetros que se seleccionan no eliminan o incluso peor, favorecen, el sobre-entrenamiento, se estaría igualmente incluyendo dicho efecto.
+* La conclusión sobre los diagramas de dispersión es correcta, no obstante se hubiese esperado que prueben hacer algo diferente para intentar ver si el modelo tenía ciertos patrones en los errores. Ejemplo: generar un gráfico por cada tipo de error, hacerlo con un porcentaje random de los datos, etc.
+
+
+***
+
+
 ## Grupo 4
 
 Integrantes.
@@ -87,6 +136,22 @@ Integrantes.
 * No analizaron correlaciones altas entre pares de variables de entrada, como por ejemplo "repeated_guest" y "no_of_previous_bokings_not_canceled".
 * No consideraron crear nuevas variables en base a los datos disponibles o no se les ocurrió ninguna?
 
+### TP2
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* No termina de quedar del todo claro que métrica van a usar. La justificación de por qué accuracy no es válida está confusa.
+* Los parámetros que intentan optimizar no tienen demasiado sentido: bajo que fundamento limitan la cantidad de entrenamientos del solver de la regresión logística por ejemplo?
+* Al modificar el peso por clase, no se está haciendo un under-sampling (esto implicaría sacar ejemplos del dataset de la clase mayoritaria). Si bien esto lo abordaron con la regresión logística, hubiese estado bueno que lo exploren también en los otros métodos.
+* La búsqueda de hiper-parámetros se debería haber repetido en los conjuntos de datos con las variables que agregaron ustedes. Al cambiar los datos, los parámetros óptimos podrían ser otros.
+* El valor reportado finalmente debería ser midiendo el modelo seleccionado con el conjunto de test. En su caso, ese conjunto no lo utilizaron en ningún momento.
+* Las conclusiones obtenidas a partir de los diagramas de dispersión y aciertos/errores del modelo no son correctas. Se esperaba que intenten encontrar relaciones/patrones respecto a los errores que comete el modelo.
+
+
+***
+
 
 ## Grupo 5
 
@@ -97,7 +162,7 @@ Integrantes.
 
 ### TP1
 
-**Nota**: Reprobado
+**Nota**: Aprobado (luego de re-entregar)
 
 **Observaciones**:
 
@@ -107,7 +172,27 @@ Integrantes.
 * Las variables numéricas que dicen que van a usar no deberían utilizarlas, dado que la suma permite predecir el target y sería información que no está disponible al momento de predecir.
 * No incluyeron ningún análisis de correlaciones, por lo que las conclusiones que sacan sobre esto no tienen sustento.
 * El conjunto de datos que terminaron usando es solo una parte de lo que mandaron para validar. El total de filas era de 7000 pero solamente tienen 1000, y algo similar pasa con las columnas.
+
+
+### TP2
+
+**Nota**: Reprobado
+
+**Observaciones**:
+
+* Aplican one-hot a variables que son boolenas, no tiene sentido hacer esto.
+* La elección de la métrica no es apropiada, no se trata de un problema binario y las clases están desbalanceadas. En ningún momento se mencionan estas características.
+* Hay errores ortográficos y de redacción en el informe.
+* Para la exploración de hiper-parámetros no se utilizó la búsqueda en grilla, que permite optimizar varios hiper-parámetros a la vez. No se dan conclusiones sobre los valores que mejor funcionaron en cada método.
+* El valor reportado finalmente debería ser midiendo el modelo seleccionado con el conjunto de test. En su caso, ese conjunto no lo utilizaron en ningún momento.
+* No se aportan conclusiones respecto a la utilización del método PCA, ventajas/desventajas, etc.
+* No se realizó el análisis propuesto del error usando los diagramas de dispersión.
 * REHACER LA ENTREGA.
+
+
+***
+
+
 
 ## Grupo 6
 
@@ -129,6 +214,23 @@ Integrantes.
 * No consideraron crear nuevas variables en base a los datos disponibles o no se les ocurrió ninguna?
 * Deben rehacer los puntos que involucren a la variable target correcta.
 
+
+### TP2
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Mezclaron los conjuntos de datos cuando realizaron los distintos experimentos, a veces validación y a veces test. La idea es que para comparar siempre se use validación, y test para reportar resultados finales al cliente.
+* No están visualizando los resultados en train, por lo que no pueden determinar si el modelo está sobre-entrenando o no.
+* No aportan conclusiones sobre por qué los modelos funcionan mejor con los parámetros optimizados.
+* Las conclusiones del primer gráfico de dispersión no son del todo correctas, se están evaluando los errores y no la distribución de la clase objetivo.
+
+
+***
+
+
+
 ## Grupo 7
 
 Integrantes.
@@ -149,3 +251,15 @@ Integrantes.
 * El gráfico de correlaciones no se puede generar por que hay un error en el código. Están queriendo analizar la correlación de las variables sin hacer la transformación previa.
 * La validación de la hipótesis se debería haber realizado con los datos, mediante algún nuevo análisis. Si en su caso se responde con los gráficos o análisis previo, en realidad no son grandes aportes. Se podría haber intentado analizar múltiples condiciones al mismpo tiempo, como por ejemplo que jugadores con mayor edad que están en un ranking más alto suelen ganar una mayor cantidad de partidos.
 * No consideraron crear nuevas variables en base a los datos disponibles o no se les ocurrió ninguna?
+
+### TP2
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Los parámetros que intentan optimizar no tienen demasiado sentido: bajo que fundamento limitan la cantidad de entrenamientos del solver de la regresión logística por ejemplo?
+* En la elección de la métrica, faltó mencionar que el conjunto de datos está balanceado y por eso podrían usar esa métrica sin problemas.
+* Entre los distintos métodos y variantes (con FE o sin, con PCA y sin) se comparan resultados, pero no se aportan conclusiones.
+* El uso de los distintos conjuntos de datos pareciera que no quedó del todo claro. La idea era que utilicen train y validation para entrenar y luego ver como funciona el modelo en un conjunto de datos que no vio, y a su vez poder contrastar entre los distintos modelos. Ahí podían detectar overfitting por ejemplo. Finalmente, cuando queremos arriesgar un valor de cómo va a funcionar el modelo en general, la idea era que reporten el valor de test (dado que el valor de validation ya lo estuvieron usando para elegir el modelo).
+* No se realizó el análisis propuesto del error usando los diagramas de dispersión.
