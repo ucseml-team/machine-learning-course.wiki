@@ -55,6 +55,7 @@
  * [Computer Vision](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
  * [Recommender Systems](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/recommender_systems.ipynb)
  * [Natural Language Processing](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/natural_language_processing.ipynb)
+ * [Audio classification](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/audio_classification.ipynb)
  * [Unsupervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/unsupervised_learning.ipynb)
  * [Anomaly Detection](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/anomaly_detection.ipynb)
  * [Reinforcement learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/reinforcement_learning.ipynb)
