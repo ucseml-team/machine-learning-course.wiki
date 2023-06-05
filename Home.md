@@ -50,7 +50,6 @@
  * [Ensembles](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/ensembles.ipynb)
  * [Feature engineering](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/feature_engineering.ipynb)
  * [Dimensionality reduction](https://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/dimensionality_reduction.ipynb) 
-
  * [Neural Networks](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/neural_networks.ipynb)
  * [Computer Vision](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/computer_vision.ipynb)
  * [Recommender Systems](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/recommender_systems.ipynb)
@@ -59,7 +58,7 @@
  * [Unsupervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/unsupervised_learning.ipynb)
  * [Anomaly Detection](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/anomaly_detection.ipynb)
  * [Reinforcement learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/reinforcement_learning.ipynb)
-
+ * [Problemas prácticos para debatir](https://docs.google.com/presentation/d/1IjbyRg1rS9JRJ3X4Xzl0StMbz4OHylVSb03oRyT2AlA/edit?usp=drive_link)
 
 # Prácticas
 
