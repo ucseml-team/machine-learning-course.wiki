@@ -58,7 +58,6 @@
  * [Unsupervised Learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/unsupervised_learning.ipynb)
  * [Anomaly Detection](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/anomaly_detection.ipynb)
  * [Reinforcement learning](http://nbviewer.jupyter.org/github/ucseml-team/machine-learning-course/blob/master/reinforcement_learning.ipynb)
- * [Problemas prácticos para debatir](https://docs.google.com/presentation/d/1IjbyRg1rS9JRJ3X4Xzl0StMbz4OHylVSb03oRyT2AlA/edit?usp=drive_link)
 
 # Prácticas
 
@@ -70,3 +69,4 @@
  * [TP 1: Análisis Exploratorio de Datos](TP1_2023)
  * [TP 2: Entrenamiento y Evaluación de Modelos](TP2_2023)
  * [TP 3: Redes Neuronales](TP3_2023)
+ * [Problemas prácticos para debatir](https://docs.google.com/presentation/d/1IjbyRg1rS9JRJ3X4Xzl0StMbz4OHylVSb03oRyT2AlA/edit?usp=drive_link)
