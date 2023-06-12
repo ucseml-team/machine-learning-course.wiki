@@ -37,6 +37,17 @@ Integrantes.
 * En el caso del grid search con árboles no tiene sentido, le están pasando simplemente un valor fijo por cada parámetro. Además, eligieron random_state como un parámetro para el modelo?. Pareciera que no investigaron para que sirve cada parámetro.
 * La conclusión sobre los diagramas de dispersión es correcta, no obstante se hubiese esperado que prueben hacer algo diferente para intentar ver si el modelo tenía ciertos patrones en los errores. Ejemplo: generar un gráfico por cada tipo de error, hacerlo con un porcentaje random de los datos, etc."
 
+### TP3
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Están los resultados con el conjunto de test y las imágenes clasificadas correcta e incorrectamente, pero no están las conclusiones finales.
+* No quedó del todo claro que buscaron probar entre una configuración/arquitectura y otra.
+* Usaron siempre dropout de entrada, no se les ocurrió probar sin usarlo?
+* No quedó del todo claro si mirarían finalmente la métrica F1 o los valores en la matriz de confusión.
+
 ***
 
 
@@ -73,6 +84,17 @@ Integrantes.
 * El uso de los distintos conjuntos de datos pareciera que no quedó del todo claro. La idea era que utilicen train y validation para entrenar y luego ver como funciona el modelo en un conjunto de datos que no vio, y a su vez poder contrastar entre los distintos modelos. Ahí podían detectar overfitting por ejemplo, que es algo que en algunos modelos se dio pero no lo destacaron. Finalmente, cuando queremos arriesgar un valor de cómo va a funcionar el modelo en general, la idea era que reporten el valor de test (dado que el valor de validation ya lo estuvieron usando para elegir el modelo).
 
 
+### TP3
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Muy bien organizada la experimentación de los distintos modelos, modificando de una cosa a la vez y seleccionando conclusiones parciales respecto a esto. Bien las conclusiones generales también.
+* En una de las conclusiones parciales mencionan "diferencia significativa". Tengan cuidado con esa frase porque se interpreta generalmente como significancia estadística, para lo cual deberían haber planteado un test de hipótesis y corroborarlo objetivamente.
+* Usaron siempre dropout de entrada, no se les ocurrió probar sin usarlo?
+* Faltó incluir un análisis de las métricas del modelo en el dataset de test, solo lo usaron para ver algunas imágenes de aciertos y fallos.
+
 ***
 
 
@@ -95,6 +117,7 @@ Integrantes.
 * Dicen que podrían eliminar filas con valores nulos, pero representan el 25% de los datos. Es un porcentaje considerable y deberían estudiar más a fondo esto antes de tomar esa determinación. 
 * La correlación se pedía que se evalúe entre todos los pares de variables, no solamente con el target. Hay algunas correlaciones que se podrían destacar pero no mencionaron. La justificación de por qué creen que no hay variables correlacionadas con el target es incorrecta.
 * En las hipótesis 2 y 3 la conclusión es incorrecta, debido a que si se compara el resultado de esa condición frente a la distribución original de los datos es totalmente al contrario de lo que dicen ustedes.
+* Las rotaciones de las imágenes en este caso podrían no tener mucho sentido, dado que pareciera que todas las personas siempre estaban en la misma posición.
 * Los hallazgos presentados no son tal cosa, están describiendo características del problema que ya introdujeron previamente.
 
 
@@ -112,6 +135,20 @@ Integrantes.
 * En un punto mencionan que hacer búsqueda de hiper-parámetros es buena práctica para reducir el overfitting en los modelos. Eso no es necesariamente así, debido a que si los parámetros que se seleccionan no eliminan o incluso peor, favorecen, el sobre-entrenamiento, se estaría igualmente incluyendo dicho efecto.
 * La conclusión sobre los diagramas de dispersión es correcta, no obstante se hubiese esperado que prueben hacer algo diferente para intentar ver si el modelo tenía ciertos patrones en los errores. Ejemplo: generar un gráfico por cada tipo de error, hacerlo con un porcentaje random de los datos, etc.
 
+
+### TP3
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Por qué mencionan que van a utilizar f1, y luego guardan las métricas precision y recall en el entrenamiento?
+* Las métricas las están calculando sobre 100 muestras nada más, podría sesgar un poco los resultados que están viendo.
+* Faltó mencionar cual sería el mejor modelo en su opinión.
+* ""Sin embargo, el modelo claramente está sobre-entrenando debido a que las métricas en el conjunto de entrenamiento tienen valor (casi) igual a 1."" -> Esto no es necesariamente cierto, depende del valor de validation. En ese caso en validation tenían 0.97, con lo cual algo de sobre-entrenamiento hay, pero es poco.
+* Las rotaciones de las imágenes en este caso podrían no tener mucho sentido, dado que pareciera que todas las personas siempre estaban en la misma posición.
+* Si bien al usar un batch_size las métricas empeoran, las métricas época a época se mostraron más estables, que no es algo que sucedía antes. Si bien a priori no es necesariamente malo, está bueno que lo noten y vean si pueden explotarlo de alguna otra manera. Por ejemplo, dejar ese valor y probar cambiar otra cosa, etc.
+* Mencionan en las conclusiones parciales que el loss es malo o que en base a eso el modelo no es eficiente, recuerden que el loss es una forma que tenemos de medir el rendimiento del modelo y no necesariamente le damos interpretación a ese valor. Para eso justamente utilizamos las métricas como f1 o precision, que también las mencionan.
 
 ***
 
@@ -150,6 +187,19 @@ Integrantes.
 * Las conclusiones obtenidas a partir de los diagramas de dispersión y aciertos/errores del modelo no son correctas. Se esperaba que intenten encontrar relaciones/patrones respecto a los errores que comete el modelo.
 
 
+### TP3
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* No está mal hacer el under-sampling, pero lo deberían haber hecho solamente en el dataset de train. De otra manera están cambiando la distribución original del problema, y no les va a permitir ver realmente como funciona el modelo en un escenario real (donde el desbalanceo existe como condición natural).
+* Las rotaciones de las imágenes en este caso podrían no tener mucho sentido, dado que pareciera que todas las personas siempre estaban en la misma posición.
+* Si bien entre modelo y modelo se mencionan algunas conclusiones, no se deja del todo claro cual fue la guía para ir probando las distintas arquitecturas o cambios que planteaban.
+* Por qué seleccionaron ese modelo para hacer aumentación de datos y no otro?
+* Muy bien por el armado de las tablas comparativas con los resultados por modelo, y bien también por decir explícitamente cuál es el modelo que consideraron funciona mejor. Tenía cierto overfitting que podrían haber mencionado.
+* Hay una partición de los datos que no usaron nunca (validation), dado que usaron test como conjunto de validación en el entrenamiento.
+
 ***
 
 
@@ -176,7 +226,7 @@ Integrantes.
 
 ### TP2
 
-**Nota**: Reprobado
+**Nota**: Aprobado (luego de re-entregar)
 
 **Observaciones**:
 
@@ -187,8 +237,16 @@ Integrantes.
 * El valor reportado finalmente debería ser midiendo el modelo seleccionado con el conjunto de test. En su caso, ese conjunto no lo utilizaron en ningún momento.
 * No se aportan conclusiones respecto a la utilización del método PCA, ventajas/desventajas, etc.
 * No se realizó el análisis propuesto del error usando los diagramas de dispersión.
-* REHACER LA ENTREGA.
 
+
+### TP3
+
+**Nota**: No aprobado
+
+**Observaciones**:
+
+* Incompleto, solo se incluyeron experimentos utilizando MLP.
+* REHACER LA ENTREGA.
 
 ***
 
@@ -227,6 +285,18 @@ Integrantes.
 * Las conclusiones del primer gráfico de dispersión no son del todo correctas, se están evaluando los errores y no la distribución de la clase objetivo.
 
 
+### TP3
+
+**Nota**: Aprobado
+
+**Observaciones**:
+
+* Muy bien en general las conclusiones que obtuvieron de los modelos.
+* Usaron accuracy como métrica general, aunque el problema estaba desbalanceado.
+* No mencionaron cual sería el modelo que según ustedes funcionaría mejor.
+* Hubiese estado bueno que dejen en el notebook todas las alternativas que probaron.
+* Bien por probar varios modelos pre-entrenados.
+
 ***
 
 
@@ -263,3 +333,7 @@ Integrantes.
 * Entre los distintos métodos y variantes (con FE o sin, con PCA y sin) se comparan resultados, pero no se aportan conclusiones.
 * El uso de los distintos conjuntos de datos pareciera que no quedó del todo claro. La idea era que utilicen train y validation para entrenar y luego ver como funciona el modelo en un conjunto de datos que no vio, y a su vez poder contrastar entre los distintos modelos. Ahí podían detectar overfitting por ejemplo. Finalmente, cuando queremos arriesgar un valor de cómo va a funcionar el modelo en general, la idea era que reporten el valor de test (dado que el valor de validation ya lo estuvieron usando para elegir el modelo).
 * No se realizó el análisis propuesto del error usando los diagramas de dispersión.
+
+### TP3
+
+**Nota**: No entregado
